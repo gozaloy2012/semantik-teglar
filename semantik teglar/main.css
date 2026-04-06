@@ -1,0 +1,36 @@
+header, nav, section, footer {
+    border:  1px solid red;
+    max-width: 1200px;
+    margin: 0 auto;
+
+}
+
+header {
+   
+    background-color: aqua;
+}
+
+nav {
+    background-color: aquamarine;
+    
+}
+   
+section {
+    background-color: azure;
+}
+
+footer {
+    background-color: antiquewhite;
+   
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+header h1 {
+    text-align: center;
+}
